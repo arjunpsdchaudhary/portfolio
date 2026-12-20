@@ -52,7 +52,7 @@ export const Projects: React.FC = () => {
                 onClick={() => setActiveCategory(cat.id)}
                 className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-medium transition-all cursor-pointer ${
                   activeCategory === cat.id
-                    ? 'bg-gradient-to-r from-[#294d73] to-[#294d73] text-[#202a38] shadow-lg shadow-purple-500/20 font-semibold scale-105'
+                    ? 'bg-gradient-to-r from-[#294d73] to-[#294d73] text-[#202a38] shadow-lg shadow-[#294d73]/10 font-semibold scale-105'
                     : 'bg-[#eeedf0] border border-[#d9dee5] text-[#657184] hover:text-[#202a38] hover:border-[#cbd3dd]'
                 }`}
               >
@@ -76,7 +76,7 @@ export const Projects: React.FC = () => {
                   <span className={`text-[10px] uppercase font-mono font-bold px-2.5 py-1 rounded-lg bg-gradient-to-r ${project.color} text-[#202a38] shadow`}>
                     {project.category.toUpperCase()}
                   </span>
-                  {/* <div className="flex items-center gap-1.5 text-xs text-[#52765d] font-mono bg-emerald-950/50 px-2 py-0.5 rounded border border-emerald-800/60">
+                  {/* <div className="flex items-center gap-1.5 text-xs text-[#52765d] font-mono bg-[#52765d]/10 px-2 py-0.5 rounded border border-[#52765d]/25">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#52765d] animate-ping" />
                     Interactive Simulator
                   </div> */}
