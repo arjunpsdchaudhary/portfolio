@@ -23,7 +23,7 @@ export const About: React.FC = () => {
           {/* Bio Story */}
           <div className="lg:col-span-7 space-y-6 text-[#4d5968] text-base leading-relaxed">
             <div className="p-6 bg-[#eeedf0] rounded-2xl border border-[#d9dee5] shadow-xl relative overflow-hidden">
-              {/* <div className="absolute top-0 right-0 p-8 text-9xl font-extrabold text-slate-800/30 pointer-events-none select-none">
+              {/* <div className="absolute top-0 right-0 p-8 text-9xl font-extrabold text-[#202a38]/10 pointer-events-none select-none">
                 🇳🇵
               </div> */}
               
