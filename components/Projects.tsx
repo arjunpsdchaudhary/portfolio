@@ -1,9 +1,8 @@
 import React, { useState } from 'react';
 import { portfolioData, Project } from '../data/portfolioData';
-import { TreeOrgDemo } from './demos/TreeOrgDemo';
 import { LmsDemo } from './demos/LmsDemo';
 import { ChatDemo } from './demos/ChatDemo';
-import { FolderGit2, Play, CheckCircle, Sparkles, X, ChevronRight } from 'lucide-react';
+import { Play, CheckCircle, Sparkles, X, ExternalLink, Github, Info } from 'lucide-react';
 
 export const Projects: React.FC = () => {
   const [activeCategory, setActiveCategory] = useState<string>('all');
@@ -15,7 +14,6 @@ export const Projects: React.FC = () => {
 
   const renderDemoComponent = (demoType: string) => {
     switch (demoType) {
-      case 'treeorg': return <TreeOrgDemo />;
       case 'lms': return <LmsDemo />;
       case 'chat': return <ChatDemo />;
       default: return null;
@@ -64,7 +62,7 @@ export const Projects: React.FC = () => {
         </div>
 
         {/* Project Cards Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
           {filteredProjects.map((project) => (
             <div
               key={project.id}
@@ -117,22 +115,39 @@ export const Projects: React.FC = () => {
                 </div>
               </div>
 
-              {/* Card Footer CTA */}
-              <div className="p-6 pt-0 mt-auto">
-                <button
-                 // onClick={() => setActiveModal(project)}
-                  className="w-full py-3.5 px-4 rounded-xl bg-[#294d73] hover:bg-[#42698f] text-white font-semibold text-sm shadow-lg shadow-[#315d86]/15 flex items-center justify-center gap-2 transition-all transform group-hover:scale-[1.02] cursor-pointer"
-                >
-                   <a href="https://github.com/arjunpsdchaudhary" className='w-full flex items-center justify-center gap-2 transition-all transform group-hover:scale-[1.02] cursor-pointer'>
-                   <img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/github.png" alt="github"/>
-                   <span>Link to Github</span>
-                   
-                </a>
-                
-                  {/* <Play size={16} className="fill-white" /> */}
-                  {/* <span>Launch Live Simulator</span> */}
-                 
-                </button>
+              {/* Project links and optional interactive details */}
+              <div className="p-6 pt-0 mt-auto flex flex-wrap gap-2">
+                {project.liveUrl && (
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="flex-1 min-w-[140px] py-3 px-4 rounded-xl bg-[#294d73] hover:bg-[#42698f] text-white font-semibold text-sm shadow-lg shadow-[#294d73]/10 inline-flex items-center justify-center gap-2 transition-colors"
+                  >
+                    <ExternalLink size={16} />
+                    <span>Live Project</span>
+                  </a>
+                )}
+                {project.repoUrl && (
+                  <a
+                    href={project.repoUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="flex-1 min-w-[120px] py-3 px-4 rounded-xl border border-[#cbd3dd] bg-[#f7f6f2] hover:bg-[#e8edf3] text-[#294d73] font-semibold text-sm inline-flex items-center justify-center gap-2 transition-colors"
+                  >
+                    <Github size={16} />
+                    <span>Source Code</span>
+                  </a>
+                )}
+                {project.demoType !== 'none' && (
+                  <button
+                    onClick={() => setActiveModal(project)}
+                    className="w-full py-3 px-4 rounded-xl border border-[#d9dee5] bg-[#eeedf0] hover:bg-[#e7e9ed] text-[#4d5968] font-medium text-sm inline-flex items-center justify-center gap-2 transition-colors"
+                  >
+                    <Info size={16} />
+                    <span>Explore Details</span>
+                  </button>
+                )}
               </div>
             </div>
           ))}
