@@ -18,7 +18,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#f7f6f2] text-[#202a38] font-sans selection:bg-[#294d73] selection:text-[#202a38]">
+    <div className="min-h-screen bg-[#f7f6f2] text-[#202a38] font-sans selection:bg-[#294d73] selection:text-white">
       {/* Top Navigation */}
       <Navbar activeSection={activeSection} setActiveSection={setActiveSection} />
 
