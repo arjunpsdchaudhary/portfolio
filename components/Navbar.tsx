@@ -63,7 +63,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection, setActiveSection 
           <div>
             <div className="font-bold text-[#202a38] tracking-tight flex items-center gap-1.5 text-base sm:text-lg">
               Arjun P. Chaudhary
-              <span className="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+              <span className="inline-block w-2 h-2 rounded-full bg-[#52765d] animate-pulse" />
             </div>
             <div className="text-[11px] text-[#657184] font-mono tracking-wider">Full-Stack & Mobile Dev</div>
           </div>
@@ -90,7 +90,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection, setActiveSection 
         <div className="hidden md:flex items-center gap-3">
           <a
             href="mailto:arjunpsd2020@gmail.com"
-            className="relative inline-flex items-center justify-center p-0.5 overflow-hidden text-xs font-medium rounded-xl group bg-gradient-to-br from-[#42698f] via-[#42698f] to-[#294d73] group-hover:from-[#42698f] group-hover:to-[#294d73] text-[#202a38] focus:ring-4 focus:outline-none focus:ring-blue-800 cursor-pointer"
+            className="relative inline-flex items-center justify-center p-0.5 overflow-hidden text-xs font-medium rounded-xl group bg-gradient-to-br from-[#42698f] via-[#42698f] to-[#294d73] group-hover:from-[#42698f] group-hover:to-[#294d73] text-[#202a38] focus:ring-4 focus:outline-none focus:ring-[#294d73]/20 cursor-pointer"
           >
             <span className="relative px-4 py-2.5 transition-all ease-in duration-75 bg-[#f7f6f2] rounded-[10px] group-hover:bg-opacity-0 flex items-center gap-2">
               <Terminal size={14} className="text-[#315d86] group-hover:text-[#202a38] transition-colors" />
@@ -124,13 +124,13 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection, setActiveSection 
                 }`}
               >
                 <span>{item.label}</span>
-                {activeSection === item.id && <span className="w-1.5 h-1.5 rounded-full bg-blue-500" />}
+                {activeSection === item.id && <span className="w-1.5 h-1.5 rounded-full bg-[#315d86]" />}
               </button>
             ))}
             <div className="pt-4 mt-2 border-t border-[#d9dee5] flex flex-col gap-3">
               <a
                 href="mailto:arjunpsd2020@gmail.com"
-                className="w-full py-3 bg-[#294d73] rounded-xl text-[#202a38] text-center font-medium shadow-lg shadow-indigo-500/25 flex items-center justify-center gap-2 cursor-pointer"
+                className="w-full py-3 bg-[#294d73] rounded-xl text-[#202a38] text-center font-medium shadow-lg shadow-[#294d73]/10 flex items-center justify-center gap-2 cursor-pointer"
               >
                 <Terminal size={16} />
                 arjunpsd2020@gmail.com
