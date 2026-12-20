@@ -52,7 +52,7 @@ export const Contact: React.FC = () => {
             <span>Direct Inquiries & Opportunities</span>
           </div>
           <h2 className="text-3xl sm:text-5xl font-extrabold text-[#202a38] tracking-tight">
-            Let's Build Something <span className="bg-gradient-to-r from-[#294d73] to-emerald-400 bg-clip-text text-transparent"></span>
+            Let's Build Something <span className="bg-gradient-to-r from-[#294d73] to-[#42698f] bg-clip-text text-transparent"></span>
           </h2>
           <p className="mt-4 text-[#4d5968] text-base sm:text-lg max-w-2xl mx-auto">
             I am currently open to full-time roles, freelance architectures, and collaborative open-source projects.
@@ -176,7 +176,7 @@ export const Contact: React.FC = () => {
                         placeholder="e.g. Sarah Jenkins"
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                        className="w-full bg-[#eeedf0] border border-[#d9dee5] focus:border-[#315d86] rounded-xl px-4 py-3 text-sm text-[#202a38] placeholder-slate-600 focus:outline-none transition-colors"
+                        className="w-full bg-[#eeedf0] border border-[#d9dee5] focus:border-[#315d86] rounded-xl px-4 py-3 text-sm text-[#202a38] placeholder-[#8792a1] focus:outline-none transition-colors"
                         required
                       />
                     </div>
@@ -187,7 +187,7 @@ export const Contact: React.FC = () => {
                         placeholder="e.g. sarah@company.com"
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                        className="w-full bg-[#eeedf0] border border-[#d9dee5] focus:border-[#315d86] rounded-xl px-4 py-3 text-sm text-[#202a38] placeholder-slate-600 focus:outline-none transition-colors"
+                        className="w-full bg-[#eeedf0] border border-[#d9dee5] focus:border-[#315d86] rounded-xl px-4 py-3 text-sm text-[#202a38] placeholder-[#8792a1] focus:outline-none transition-colors"
                         required
                       />
                     </div>
@@ -200,7 +200,7 @@ export const Contact: React.FC = () => {
                       placeholder="What is this regarding?"
                       value={formData.subject}
                       onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                      className="w-full bg-[#eeedf0] border border-[#d9dee5] focus:border-[#315d86] rounded-xl px-4 py-3 text-sm text-[#202a38] placeholder-slate-600 focus:outline-none transition-colors"
+                      className="w-full bg-[#eeedf0] border border-[#d9dee5] focus:border-[#315d86] rounded-xl px-4 py-3 text-sm text-[#202a38] placeholder-[#8792a1] focus:outline-none transition-colors"
                       required
                     />
                   </div>
@@ -212,7 +212,7 @@ export const Contact: React.FC = () => {
                       placeholder="Share details about your project, timeline, or team..."
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      className="w-full bg-[#eeedf0] border border-[#d9dee5] focus:border-[#315d86] rounded-xl px-4 py-3 text-sm text-[#202a38] placeholder-slate-600 focus:outline-none transition-colors resize-none"
+                      className="w-full bg-[#eeedf0] border border-[#d9dee5] focus:border-[#315d86] rounded-xl px-4 py-3 text-sm text-[#202a38] placeholder-[#8792a1] focus:outline-none transition-colors resize-none"
                       required
                     />
                   </div>
