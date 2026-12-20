@@ -4,7 +4,7 @@ import {
   ArrowDown,
   ArrowRight,
   ArrowUpRight,
-  Github,
+  Code2,
 } from "lucide-react";
 
 const projects = [
@@ -129,7 +129,7 @@ export default function Home() {
                 <div className="tag-list">{project.stack.map((item) => <span key={item}>{item}</span>)}</div>
                 <div className="project-links">
                   <a href={project.href} target="_blank" rel="noreferrer">{project.kind === "family" ? "View live project" : "View project"} <ArrowUpRight size={16} /></a>
-                  <a className="repo-link" href={project.repo} target="_blank" rel="noreferrer"><Github size={16} /> Source code</a>
+                  <a className="repo-link" href={project.repo} target="_blank" rel="noreferrer"><Code2 size={16} /> Source code</a>
                 </div>
               </div>
             </article>
@@ -155,7 +155,7 @@ export default function Home() {
         <div className="contact-row">
           <h2>Let’s make<br /><em>something useful.</em></h2>
           <div className="contact-actions">
-            <a className="button button-light" href="https://github.com/arjunpsdchaudhary" target="_blank" rel="noreferrer"><Github size={17} /> Find me on GitHub <ArrowUpRight size={16} /></a>
+            <a className="button button-light" href="https://github.com/arjunpsdchaudhary" target="_blank" rel="noreferrer"><Code2 size={17} /> Find me on GitHub <ArrowUpRight size={16} /></a>
             <a className="contact-secondary" href="https://github.com/arjunpsdchaudhary?tab=repositories" target="_blank" rel="noreferrer">Browse all repositories <ArrowRight size={15} /></a>
           </div>
         </div>
