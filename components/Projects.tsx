@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { portfolioData, Project } from '../data/portfolioData';
 import { LmsDemo } from './demos/LmsDemo';
 import { ChatDemo } from './demos/ChatDemo';
-import { Play, CheckCircle, Sparkles, X, ExternalLink, Github, Info } from 'lucide-react';
+import { Play, CheckCircle, Sparkles, X, ExternalLink, Code2, Info } from 'lucide-react';
 
 export const Projects: React.FC = () => {
   const [activeCategory, setActiveCategory] = useState<string>('all');
@@ -135,7 +135,7 @@ export const Projects: React.FC = () => {
                     rel="noreferrer"
                     className="flex-1 min-w-[120px] py-3 px-4 rounded-xl border border-[#cbd3dd] bg-[#f7f6f2] hover:bg-[#e8edf3] text-[#294d73] font-semibold text-sm inline-flex items-center justify-center gap-2 transition-colors"
                   >
-                    <Github size={16} />
+                    <Code2 size={16} />
                     <span>Source Code</span>
                   </a>
                 )}
