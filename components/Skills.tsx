@@ -22,7 +22,7 @@ export const Skills: React.FC = () => {
   return (
     <section id="skills" className="py-24 relative overflow-hidden">
       <div className="absolute top-1/2 left-0 w-80 h-80 bg-[#294d73]/5 blur-[120px] rounded-full pointer-events-none" />
-      <div className="absolute bottom-0 right-0 w-96 h-96 bg-emerald-600/5 blur-[140px] rounded-full pointer-events-none" />
+      <div className="absolute bottom-0 right-0 w-96 h-96 bg-[#52765d]/5 blur-[140px] rounded-full pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
@@ -31,7 +31,7 @@ export const Skills: React.FC = () => {
             <span>Comprehensive Tech Stack</span>
           </div>
           <h2 className="text-3xl sm:text-5xl font-extrabold text-[#202a38] tracking-tight">
-            My <span className="bg-gradient-to-r from-[#294d73] via-[#42698f] to-emerald-400 bg-clip-text text-transparent">Technical Background</span>
+            My <span className="bg-gradient-to-r from-[#294d73] via-[#42698f] to-[#42698f] bg-clip-text text-transparent">Technical Background</span>
           </h2>
           {/* <p className="mt-4 text-[#4d5968] text-base sm:text-lg max-w-2xl mx-auto">
             Click on any technology below to inspect specific use-cases and architectural highlights from my full-stack projects.
@@ -84,7 +84,7 @@ export const Skills: React.FC = () => {
                       onClick={() => setInspectedSkill(skill.name === inspectedSkill ? null : skill.name)}
                       className={`group p-5 rounded-2xl text-left border transition-all duration-300 relative overflow-hidden cursor-pointer ${
                         isInspected
-                          ? 'bg-[#e7e9ed]/90 border-[#315d86] shadow-xl shadow-blue-500/10 ring-1 ring-[#315d86]/30 transform scale-[1.02]'
+                          ? 'bg-[#e7e9ed]/90 border-[#315d86] shadow-xl shadow-[#294d73]/10 ring-1 ring-[#315d86]/30 transform scale-[1.02]'
                           : 'bg-[#eeedf0] border-[#d9dee5] hover:border-[#cbd3dd] hover:bg-[#e7e9ed]/50'
                       }`}
                     >
