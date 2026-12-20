@@ -51,7 +51,7 @@ export const Skills: React.FC = () => {
                 onClick={() => setActiveTab(tab.id)}
                 className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-medium transition-all cursor-pointer ${
                   activeTab === tab.id
-                    ? 'bg-gradient-to-r from-[#294d73] to-[#294d73] text-[#202a38] shadow-lg shadow-[#315d86]/15 font-semibold scale-105'
+                    ? 'bg-[#294d73] text-white shadow-lg shadow-[#315d86]/15 font-semibold scale-105'
                     : 'bg-[#eeedf0] border border-[#d9dee5] text-[#657184] hover:text-[#202a38] hover:border-[#cbd3dd]'
                 }`}
               >
