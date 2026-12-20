@@ -8,7 +8,9 @@ export interface Project {
   technologies: string[];
   features: string[];
   color: string;
-  demoType: 'treeorg' | 'lms' | 'chat';
+  demoType: 'none' | 'lms' | 'chat';
+  liveUrl?: string;
+  repoUrl?: string;
 }
 
 export interface SkillCategory {
@@ -33,59 +35,81 @@ export const portfolioData = {
       title: "Frontend Development",
       icon: "Layout",
       skills: [
-        { name: "Next.js", level: 95, color: "bg-black text-white border-gray-700", description: "App router, SSR/SSG, server actions, API routes optimization" },
-        { name: "React", level: 92, color: "bg-cyan-950 text-cyan-400 border-cyan-800", description: "Hooks, custom state management, component lifecycle, virtual DOM" },
-        { name: "React Flow", level: 88, color: "bg-pink-950 text-pink-400 border-pink-800", description: "Custom nodes, edge routing, interactive graph hierarchy visualizations" },
-        { name: "Tailwind CSS", level: 95, color: "bg-blue-950 text-blue-400 border-blue-800", description: "Responsive layouts, utility-first design, animations, dark mode" },
-        { name: "HTML & CSS", level: 98, color: "bg-orange-950 text-orange-400 border-orange-800", description: "Semantic markup, CSS grid & flexbox, accessibility standards" },
-        { name: "JavaScript", level: 92, color: "bg-yellow-950 text-yellow-400 border-yellow-800", description: "ES6+, async/await, closures, prototypes, DOM manipulation" }
+        { name: "Next.js", level: 95, color: "bg-[#e8edf3] text-[#294d73] border-[#cbd3dd]", description: "App router, SSR/SSG, server actions, API routes optimization" },
+        { name: "React", level: 92, color: "bg-[#e8edf3] text-[#294d73] border-[#cbd3dd]", description: "Hooks, custom state management, component lifecycle, virtual DOM" },
+        { name: "React Flow", level: 88, color: "bg-[#e8edf3] text-[#294d73] border-[#cbd3dd]", description: "Custom nodes, edge routing, interactive graph hierarchy visualizations" },
+        { name: "Tailwind CSS", level: 95, color: "bg-[#e8edf3] text-[#294d73] border-[#cbd3dd]", description: "Responsive layouts, utility-first design, animations, dark mode" },
+        { name: "HTML & CSS", level: 98, color: "bg-[#f1ebe3] text-[#8a6238] border-[#ded3c5]", description: "Semantic markup, CSS grid & flexbox, accessibility standards" },
+        { name: "JavaScript", level: 92, color: "bg-[#f1ebe3] text-[#8a6238] border-[#ded3c5]", description: "ES6+, async/await, closures, prototypes, DOM manipulation" }
       ]
     },
     {
       title: "Backend & Databases",
       icon: "Database",
       skills: [
-        { name: "Next.js API", level: 90, color: "bg-neutral-900 text-neutral-300 border-neutral-700", description: "RESTful endpoints, middleware, serverless functions, rate limiting" },
-        { name: "MongoDB", level: 88, color: "bg-emerald-950 text-emerald-400 border-emerald-800", description: "Mongoose ODM, schemas, indexing, aggregation pipelines" },
-        { name: "Neo4j", level: 85, color: "bg-blue-950 text-indigo-400 border-blue-800", description: "Cypher query language, graph data modeling, nodes & relationships" },
+        { name: "Next.js API", level: 90, color: "bg-[#e7e9ed] text-[#4d5968] border-[#cbd3dd]", description: "RESTful endpoints, middleware, serverless functions, rate limiting" },
+        { name: "MongoDB", level: 88, color: "bg-[#edf1eb] text-[#52765d] border-[#d0dbcc]", description: "Mongoose ODM, schemas, indexing, aggregation pipelines" },
+        { name: "Neo4j", level: 85, color: "bg-[#e8edf3] text-[#294d73] border-[#cbd3dd]", description: "Cypher query language, graph data modeling, nodes & relationships" },
       ]
     },
     {
       title: "Mobile Development",
       icon: "Smartphone",
       skills: [
-        { name: "Flutter", level: 85, color: "bg-sky-950 text-sky-400 border-sky-800", description: "Cross-platform mobile apps, Dart, beautiful custom widgets, Provider/Bloc" },
-        { name: "Java (Android)", level: 88, color: "bg-green-950 text-green-400 border-green-800", description: "Native Android development, background services, broadcast receivers" }
+        { name: "Flutter", level: 85, color: "bg-[#e8edf3] text-[#294d73] border-[#cbd3dd]", description: "Cross-platform mobile apps, Dart, beautiful custom widgets, Provider/Bloc" },
+        { name: "Java (Android)", level: 88, color: "bg-[#edf1eb] text-[#52765d] border-[#d0dbcc]", description: "Native Android development, background services, broadcast receivers" }
       ]
     },
     {
       title: "Security & Architecture",
       icon: "ShieldCheck",
       skills: [
-        { name: "JWT", level: 94, color: "bg-violet-950 text-violet-400 border-violet-800", description: "JSON Web Tokens for secure stateless API authentication & claims" },
-        { name: "PASETO", level: 88, color: "bg-amber-950 text-amber-400 border-amber-800", description: "Platform-Agnostic Security Tokens for tamper-proof cryptography" },
-        { name: "RBAC", level: 92, color: "bg-teal-950 text-teal-400 border-teal-800", description: "Role-Based Access Control architecture for granular permissions" }
+        { name: "JWT", level: 94, color: "bg-[#e8edf3] text-[#294d73] border-[#cbd3dd]", description: "JSON Web Tokens for secure stateless API authentication & claims" },
+        { name: "PASETO", level: 88, color: "bg-[#f1ebe3] text-[#8a6238] border-[#ded3c5]", description: "Platform-Agnostic Security Tokens for tamper-proof cryptography" },
+        { name: "RBAC", level: 92, color: "bg-[#edf1eb] text-[#52765d] border-[#d0dbcc]", description: "Role-Based Access Control architecture for granular permissions" }
       ]
     }
   ],
   projects: [
     {
-      id: "treeorg",
-      title: "TreeOrg",
-      subtitle: "Enterprise Hierarchical Org Chart Platform",
+      id: "family-tree-visualizer",
+      title: "Family Tree Visualizer",
+      subtitle: "Interactive Family History & Relationship Mapping",
       category: "fullstack",
-      summary: "Interactive hierarchical graph builder visualizing company structures level-wise with relationship edges.",
-      description: "A cutting-edge visualization platform that lets organizations construct dynamic hierarchical diagrams of their company. Every employee is rendered as an interactive node positioned by seniority level—from C-level executives at the root level down to managers and contributors. Built with React Flow for rich interactivity and Neo4j graph database to naturally query deep organizational relationships like 'manages' or 'collaborates with'.",
-      technologies: ["Next.js", "React Flow", "Neo4j", "Tailwind CSS", "TypeScript"],
+      summary: "A full-stack family-tree platform for building, exploring, and exporting rich family relationship diagrams.",
+      description: "Family Tree Visualizer turns family relationships into an interactive, navigable graph. Members are represented as connected nodes, making parent-child relationships and multiple generations easy to explore. The application combines a Next.js interface with React Flow for the visual editor, Neo4j for graph relationships, and PostgreSQL with Drizzle for application data. It also includes account access and Google authentication, plus export workflows for sharing family diagrams.",
+      technologies: ["Next.js", "React", "React Flow", "Neo4j", "PostgreSQL", "Drizzle ORM", "Better Auth", "TypeScript"],
       features: [
-        "Level-wise automated node positioning & tree hierarchy",
-        "Neo4j graph database integration for lightning-fast relationship queries",
-        "Custom edge connections with descriptive tags ('manages', 'collaborates')",
-        "Interactive node expansion, search, and employee profile inspection",
-        "Export org charts to high-res image or JSON"
+        "Create and explore multi-generation family trees with connected member nodes",
+        "Visualize parent-child relationships in an interactive graph canvas",
+        "Store and query connected family relationships with Neo4j",
+        "Account authentication with Google sign-in",
+        "Export family diagrams to PNG, SVG, PDF, or JSON"
       ],
-      color: "from-blue-600 to-indigo-600",
-      demoType: "treeorg"
+      color: "from-[#294d73] to-[#42698f]",
+      demoType: "none",
+      liveUrl: "https://family-tree-visualizer.arjunprasad.com.np",
+      repoUrl: "https://github.com/arjunpsdchaudhary/family-tree-visualizer"
+    },
+    {
+      id: "canvas-kit",
+      title: "Canvas Kit",
+      subtitle: "Extensible Canva-Style Design Editor",
+      category: "fullstack",
+      summary: "A modular canvas editor with a framework-independent TypeScript engine, interactive Konva renderer, and optional AI-assisted editing.",
+      description: "Canvas Kit is a Canva-style editor starter built around a pure TypeScript document engine. The engine owns the canonical design state, commands, validation, history, and editing operations; React and Konva act as adapters rather than owning the document model. The playground brings these capabilities together with drawing tools, layers, selection, snapping, import/export, autosave, and optional AI providers.",
+      technologies: ["TypeScript", "React", "Next.js", "Vite", "Konva", "PostgreSQL", "Drizzle ORM", "Ollama", "Gemini", "OpenAI"],
+      features: [
+        "Framework-independent document engine with validated commands and undo/redo history",
+        "Canvas tools for shapes, text, images, freehand drawing, and erasing",
+        "Selection, transforms, snapping, layers, alignment, and responsive controls",
+        "Versioned JSON import/export, local autosave, and 2× PNG export",
+        "Optional local and hosted AI editing providers behind a provider-independent interface"
+      ],
+      color: "from-[#294d73] to-[#42698f]",
+      demoType: "none",
+      liveUrl: "https://canvas-kit-se65-chi.vercel.app",
+      repoUrl: "https://github.com/arjunpsdchaudhary/canvas-kit"
     },
     {
       id: "lms",
@@ -102,7 +126,7 @@ export const portfolioData = {
         "Student portal for course browsing, one-click enrollment, and progress tracking",
         "Responsive, lightning-fast UI optimized with Next.js App Router"
       ],
-      color: "from-emerald-600 to-teal-600",
+      color: "from-[#294d73] to-[#42698f]",
       demoType: "lms"
     },
     {
@@ -119,7 +143,7 @@ export const portfolioData = {
         "Secure user authentication and message persistence",
         "Clean, intuitive material-design mobile user interface"
       ],
-      color: "from-purple-600 to-pink-600",
+      color: "from-[#294d73] to-[#42698f]",
       demoType: "chat"
     }
   ] as Project[],
