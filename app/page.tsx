@@ -5,10 +5,6 @@ import {
   ArrowRight,
   ArrowUpRight,
   Github,
-  Linkedin,
-  Mail,
-  MapPin,
-  MoveUpRight,
 } from "lucide-react";
 
 const projects = [
