@@ -40,20 +40,20 @@ export const About: React.FC = () => {
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div className="p-5 bg-gradient-to-br from-[#eeedf0] to-[#0f172a] rounded-xl border border-[#d9dee5] flex items-start gap-3.5">
-                <div className="p-2.5 rounded-lg bg-[#315d86]/10 text-[#315d86] mt-1">
+              <div className="p-5 bg-gradient-to-br from-[#ffffff] via-[#f4f5f5] to-[#e8edf3] rounded-xl border border-[#d9dee5] shadow-sm flex items-start gap-3.5">
+                <div className="p-2.5 rounded-lg bg-[#e8edf3] text-[#294d73] border border-[#d4deea] mt-1">
                   <ShieldCheck size={20} />
                 </div>
                 <div>
                   <h4 className="font-semibold text-[#202a38] text-sm mb-1">Security First Architecture</h4>
-                  <p className="text-xs text-[#657184] leading-normal">
+                  <p className="text-xs text-[#4d5968] leading-relaxed">
                     Deep expertise in stateless authentication using encrypted JWT and PASETO tokens for tamper-proof API communication.
                   </p>
                 </div>
               </div>
 
-              <div className="p-5 bg-gradient-to-br from-[#eeedf0] to-[#0f172a] rounded-xl border border-[#d9dee5] flex items-start gap-3.5">
-                <div className="p-2.5 rounded-lg bg-[#294d73]/8 text-[#315d86] mt-1">
+              <div className="p-5 bg-gradient-to-br from-[#ffffff] via-[#f7f7f3] to-[#edf1eb] rounded-xl border border-[#d9dee5] shadow-sm flex items-start gap-3.5">
+                <div className="p-2.5 rounded-lg bg-[#e8edf3] text-[#294d73] border border-[#d4deea] mt-1">
                   <Cpu size={20} />
                 </div>
                 <div>
