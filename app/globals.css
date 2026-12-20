@@ -3,7 +3,18 @@
 :root {
   color-scheme: light;
   --background: #f7f6f2;
+  --surface: #eeedf0;
+  --surface-raised: #ffffff;
+  --surface-muted: #e7e9ed;
   --foreground: #202a38;
+  --muted: #657184;
+  --line: #d9dee5;
+  --line-strong: #cbd3dd;
+  --accent: #294d73;
+  --accent-hover: #42698f;
+  --accent-soft: #e8edf3;
+  --success: #52765d;
+  --warm: #8a6238;
 }
 
 @theme inline {
@@ -13,6 +24,9 @@
   --font-mono: var(--font-geist-mono);
 }
 
-html { scroll-behavior: smooth; }
-body { background: var(--background); color: var(--foreground); }
-::selection { background: #294d73; color: #ffffff; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; background: var(--background); color: var(--foreground); -webkit-font-smoothing: antialiased; }
+::selection { background: var(--accent); color: #fff; }
+button, a, input, textarea { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 2px solid var(--accent-hover); outline-offset: 3px; }
