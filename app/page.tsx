@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowUpRight, Github, Linkedin, Mail } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
 const projects = [
   {
@@ -80,7 +80,7 @@ export default function Home() {
                     {index === 0 ? "Live website" : "Project repository"} <ArrowUpRight size={15} />
                   </a>
                   <a href={project.source} target="_blank" rel="noreferrer">
-                    <Github size={15} /> Source code
+                    Source code
                   </a>
                 </div>
               </div>
@@ -110,8 +110,8 @@ export default function Home() {
           <a href="mailto:arjunpsd2020@gmail.com">arjunpsd2020@gmail.com <ArrowUpRight size={15} /></a>
         </div>
         <div className="social-links">
-          <a href="https://github.com/arjunpsdchaudhary" target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={19} /></a>
-          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={19} /></a>
+          <a href="https://github.com/arjunpsdchaudhary" target="_blank" rel="noreferrer">GitHub</a>
+          
         </div>
         <p className="copyright">© {new Date().getFullYear()} Arjun Chaudhary</p>
       </footer>
