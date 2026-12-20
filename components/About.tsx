@@ -12,7 +12,7 @@ export const About: React.FC = () => {
             <span>Personal Background</span>
           </div>
           <h2 className="text-3xl sm:text-5xl font-extrabold text-[#202a38] tracking-tight">
-            About <span className="bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent">Arjun P. Chaudhary</span>
+            About <span className="bg-gradient-to-r from-[#294d73] to-[#42698f] bg-clip-text text-transparent">Arjun P. Chaudhary</span>
           </h2>
           <p className="mt-4 text-[#4d5968] text-base sm:text-lg">
             Engineering robust web systems, graph databases, and native mobile apps with an uncompromising focus on clean architecture.
@@ -28,19 +28,19 @@ export const About: React.FC = () => {
               </div> */}
               
               <h3 className="text-xl font-bold text-[#202a38] mb-4 flex items-center gap-2">
-                <MapPin className="text-amber-400" />
+                <MapPin className="text-[#8a6238]" />
                 Nepal-Rupandehi, Building for the Global Web
               </h3>
               <p className="mb-4">
                 Namaste! I am <strong className="text-[#202a38]">Arjun Prasad Chaudhary</strong>, a 21-year-old passionate full-stack developer and mobile application architect from beautiful Nepal. My fascination with computers began early, sparking an intense curiosity for how code transforms ideas into interactive realities.
               </p>
               <p>
-                Over the years, I've specialized heavily in <strong className="text-[#315d86]">Next.js</strong> for modern frontend architectures and backend API routes, combined with robust mobile engineering in <strong className="text-emerald-400">Java and Flutter</strong>. Whether setting up complex graph connections with <strong className="text-[#315d86]">Neo4j</strong> or structuring secure authentication mechanisms using <strong className="text-amber-400">JWT and PASETO tokens</strong>, I strive to write maintainable, efficient, and secure software.
+                Over the years, I've specialized heavily in <strong className="text-[#315d86]">Next.js</strong> for modern frontend architectures and backend API routes, combined with robust mobile engineering in <strong className="text-[#52765d]">Java and Flutter</strong>. Whether setting up complex graph connections with <strong className="text-[#315d86]">Neo4j</strong> or structuring secure authentication mechanisms using <strong className="text-[#8a6238]">JWT and PASETO tokens</strong>, I strive to write maintainable, efficient, and secure software.
               </p>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div className="p-5 bg-gradient-to-br from-slate-900 to-[#0f172a] rounded-xl border border-[#d9dee5] flex items-start gap-3.5">
+              <div className="p-5 bg-gradient-to-br from-[#eeedf0] to-[#0f172a] rounded-xl border border-[#d9dee5] flex items-start gap-3.5">
                 <div className="p-2.5 rounded-lg bg-[#315d86]/10 text-[#315d86] mt-1">
                   <ShieldCheck size={20} />
                 </div>
@@ -52,8 +52,8 @@ export const About: React.FC = () => {
                 </div>
               </div>
 
-              <div className="p-5 bg-gradient-to-br from-slate-900 to-[#0f172a] rounded-xl border border-[#d9dee5] flex items-start gap-3.5">
-                <div className="p-2.5 rounded-lg bg-purple-500/10 text-[#315d86] mt-1">
+              <div className="p-5 bg-gradient-to-br from-[#eeedf0] to-[#0f172a] rounded-xl border border-[#d9dee5] flex items-start gap-3.5">
+                <div className="p-2.5 rounded-lg bg-[#294d73]/8 text-[#315d86] mt-1">
                   <Cpu size={20} />
                 </div>
                 <div>
