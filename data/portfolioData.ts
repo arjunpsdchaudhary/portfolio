@@ -8,7 +8,9 @@ export interface Project {
   technologies: string[];
   features: string[];
   color: string;
-  demoType: 'treeorg' | 'lms' | 'chat';
+  demoType: 'none' | 'lms' | 'chat';
+  liveUrl?: string;
+  repoUrl?: string;
 }
 
 export interface SkillCategory {
@@ -70,22 +72,44 @@ export const portfolioData = {
   ],
   projects: [
     {
-      id: "treeorg",
-      title: "TreeOrg",
-      subtitle: "Enterprise Hierarchical Org Chart Platform",
+      id: "family-tree-visualizer",
+      title: "Family Tree Visualizer",
+      subtitle: "Interactive Family History & Relationship Mapping",
       category: "fullstack",
-      summary: "Interactive hierarchical graph builder visualizing company structures level-wise with relationship edges.",
-      description: "A cutting-edge visualization platform that lets organizations construct dynamic hierarchical diagrams of their company. Every employee is rendered as an interactive node positioned by seniority level—from C-level executives at the root level down to managers and contributors. Built with React Flow for rich interactivity and Neo4j graph database to naturally query deep organizational relationships like 'manages' or 'collaborates with'.",
-      technologies: ["Next.js", "React Flow", "Neo4j", "Tailwind CSS", "TypeScript"],
+      summary: "A full-stack family-tree platform for building, exploring, and exporting rich family relationship diagrams.",
+      description: "Family Tree Visualizer turns family relationships into an interactive, navigable graph. Members are represented as connected nodes, making parent-child relationships and multiple generations easy to explore. The application combines a Next.js interface with React Flow for the visual editor, Neo4j for graph relationships, and PostgreSQL with Drizzle for application data. It also includes account access and Google authentication, plus export workflows for sharing family diagrams.",
+      technologies: ["Next.js", "React", "React Flow", "Neo4j", "PostgreSQL", "Drizzle ORM", "Better Auth", "TypeScript"],
       features: [
-        "Level-wise automated node positioning & tree hierarchy",
-        "Neo4j graph database integration for lightning-fast relationship queries",
-        "Custom edge connections with descriptive tags ('manages', 'collaborates')",
-        "Interactive node expansion, search, and employee profile inspection",
-        "Export org charts to high-res image or JSON"
+        "Create and explore multi-generation family trees with connected member nodes",
+        "Visualize parent-child relationships in an interactive graph canvas",
+        "Store and query connected family relationships with Neo4j",
+        "Account authentication with Google sign-in",
+        "Export family diagrams to PNG, SVG, PDF, or JSON"
       ],
       color: "from-[#294d73] to-[#42698f]",
-      demoType: "treeorg"
+      demoType: "none",
+      liveUrl: "https://family-tree-visualizer.arjunprasad.com.np",
+      repoUrl: "https://github.com/arjunpsdchaudhary/family-tree-visualizer"
+    },
+    {
+      id: "canvas-kit",
+      title: "Canvas Kit",
+      subtitle: "Extensible Canva-Style Design Editor",
+      category: "fullstack",
+      summary: "A modular canvas editor with a framework-independent TypeScript engine, interactive Konva renderer, and optional AI-assisted editing.",
+      description: "Canvas Kit is a Canva-style editor starter built around a pure TypeScript document engine. The engine owns the canonical design state, commands, validation, history, and editing operations; React and Konva act as adapters rather than owning the document model. The playground brings these capabilities together with drawing tools, layers, selection, snapping, import/export, autosave, and optional AI providers.",
+      technologies: ["TypeScript", "React", "Next.js", "Vite", "Konva", "PostgreSQL", "Drizzle ORM", "Ollama", "Gemini", "OpenAI"],
+      features: [
+        "Framework-independent document engine with validated commands and undo/redo history",
+        "Canvas tools for shapes, text, images, freehand drawing, and erasing",
+        "Selection, transforms, snapping, layers, alignment, and responsive controls",
+        "Versioned JSON import/export, local autosave, and 2× PNG export",
+        "Optional local and hosted AI editing providers behind a provider-independent interface"
+      ],
+      color: "from-[#294d73] to-[#42698f]",
+      demoType: "none",
+      liveUrl: "https://canvas-kit.arjunprasad.com.np",
+      repoUrl: "https://github.com/arjunpsdchaudhary/canvas-kit"
     },
     {
       id: "lms",
