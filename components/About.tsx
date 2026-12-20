@@ -58,7 +58,7 @@ export const About: React.FC = () => {
                 </div>
                 <div>
                   <h4 className="font-semibold text-[#202a38] text-sm mb-1">Complex Data Modeling</h4>
-                  <p className="text-xs text-[#657184] leading-normal">
+                  <p className="text-xs text-[#4d5968] leading-relaxed">
                     Proficient in both document stores (MongoDB) and graph relationships (Neo4j) for hierarchical node organization.
                   </p>
                 </div>
