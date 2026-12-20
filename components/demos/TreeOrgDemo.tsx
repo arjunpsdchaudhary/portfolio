@@ -114,7 +114,7 @@ export const TreeOrgDemo: React.FC = () => {
                 onClick={() => setSelectedNode(node.id)}
                 className={`flex items-center gap-3 px-4 py-3 rounded-xl border transition-all duration-200 text-left min-w-[210px] ${
                   isSelected
-                    ? 'bg-[#294d73]/10 border-[#315d86] text-white shadow-lg ring-2 ring-[#315d86]/30 scale-105 z-20'
+                    ? 'bg-[#e8edf3] border-[#315d86] text-[#294d73] shadow-lg ring-2 ring-[#315d86]/30 scale-105 z-20'
                     : isManagedBySelected
                     ? 'bg-[#e8edf3] border-[#315d86]/30 text-[#294d73] ring-1 ring-[#315d86]/25'
                     : 'bg-[#e7e9ed] border-[#d9dee5] hover:border-[#315d86] text-[#657184] hover:text-[#4d5968]'
