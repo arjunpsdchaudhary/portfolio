@@ -108,7 +108,7 @@ export const portfolioData = {
       ],
       color: "from-[#294d73] to-[#42698f]",
       demoType: "none",
-      liveUrl: "https://canvas-kit.arjunprasad.com.np",
+      liveUrl: "https://canvas-kit-se65-chi.vercel.app",
       repoUrl: "https://github.com/arjunpsdchaudhary/canvas-kit"
     },
     {
