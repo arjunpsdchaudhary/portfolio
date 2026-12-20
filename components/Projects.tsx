@@ -24,16 +24,16 @@ export const Projects: React.FC = () => {
 
   return (
     <section id="projects" className="py-24 relative overflow-hidden bg-[#eeedf0] border-y border-[#d9dee5]">
-      <div className="absolute top-1/3 right-0 w-96 h-96 bg-purple-600/5 blur-[150px] rounded-full pointer-events-none" />
+      <div className="absolute top-1/3 right-0 w-96 h-96 bg-[#294d73]/5 blur-[150px] rounded-full pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          {/* <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-500/10 text-[#315d86] text-xs font-mono mb-3">
+          {/* <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#294d73]/8 text-[#315d86] text-xs font-mono mb-3">
             <FolderGit2 size={14} />
             <span>Showcase & Live Simulators</span>
           </div> */}
           <h2 className="text-3xl sm:text-5xl font-extrabold text-[#202a38] tracking-tight">
-             <span className="bg-gradient-to-r from-purple-400 via-indigo-400 to-blue-400 bg-clip-text text-transparent">Engineering Projects</span>
+             <span className="bg-gradient-to-r from-[#42698f] via-[#42698f] to-[#42698f] bg-clip-text text-transparent">Engineering Projects</span>
           </h2>
           {/* <p className="mt-4 text-[#4d5968] text-base sm:text-lg max-w-2xl mx-auto">
             Click <strong className="text-[#202a38]">"Launch Live Simulator"</strong> on any project to interactively experience its core architecture directly in your browser.
@@ -76,8 +76,8 @@ export const Projects: React.FC = () => {
                   <span className={`text-[10px] uppercase font-mono font-bold px-2.5 py-1 rounded-lg bg-gradient-to-r ${project.color} text-[#202a38] shadow`}>
                     {project.category.toUpperCase()}
                   </span>
-                  {/* <div className="flex items-center gap-1.5 text-xs text-emerald-400 font-mono bg-emerald-950/50 px-2 py-0.5 rounded border border-emerald-800/60">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping" />
+                  {/* <div className="flex items-center gap-1.5 text-xs text-[#52765d] font-mono bg-emerald-950/50 px-2 py-0.5 rounded border border-emerald-800/60">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#52765d] animate-ping" />
                     Interactive Simulator
                   </div> */}
                 </div>
@@ -121,7 +121,7 @@ export const Projects: React.FC = () => {
               <div className="p-6 pt-0 mt-auto">
                 <button
                  // onClick={() => setActiveModal(project)}
-                  className="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-[#294d73] via-[#294d73] to-[#294d73] hover:from-[#42698f] hover:to-[#42698f] text-[#202a38] font-semibold text-sm shadow-lg shadow-[#315d86]/15 flex items-center justify-center gap-2 transition-all transform group-hover:scale-[1.02] cursor-pointer"
+                  className="w-full py-3.5 px-4 rounded-xl bg-[#294d73] hover:from-[#42698f] hover:to-[#42698f] text-[#202a38] font-semibold text-sm shadow-lg shadow-[#315d86]/15 flex items-center justify-center gap-2 transition-all transform group-hover:scale-[1.02] cursor-pointer"
                 >
                    <a href="https://github.com/arjunpsdchaudhary" className='w-full flex items-center justify-center gap-2 transition-all transform group-hover:scale-[1.02] cursor-pointer'>
                    <img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/github.png" alt="github"/>
@@ -150,7 +150,7 @@ export const Projects: React.FC = () => {
                   </div>
                   <h3 className="text-xl sm:text-2xl font-bold text-[#202a38] flex items-center gap-3">
                     {activeModal.title}
-                    <span className="text-xs px-2.5 py-1 rounded-full bg-blue-500/20 text-[#315d86] font-mono font-normal">
+                    <span className="text-xs px-2.5 py-1 rounded-full bg-[#294d73]/10 text-[#315d86] font-mono font-normal">
                       {activeModal.subtitle}
                     </span>
                   </h3>
@@ -168,7 +168,7 @@ export const Projects: React.FC = () => {
               <div className="p-6 sm:p-8 space-y-8 flex-1">
                 <div>
                   <h4 className="text-sm font-mono text-[#657184] uppercase tracking-wider mb-2">Detailed Overview</h4>
-                  <p className="text-slate-200 text-sm sm:text-base leading-relaxed">
+                  <p className="text-[#4d5968] text-sm sm:text-base leading-relaxed">
                     {activeModal.description}
                   </p>
                 </div>
@@ -176,7 +176,7 @@ export const Projects: React.FC = () => {
                 {/* Embedded Live Simulator */}
                 <div className="space-y-3">
                   <div className="flex items-center justify-between">
-                    <h4 className="text-sm font-mono text-emerald-400 uppercase tracking-wider flex items-center gap-2">
+                    <h4 className="text-sm font-mono text-[#52765d] uppercase tracking-wider flex items-center gap-2">
                       <Play size={14} className="fill-emerald-400" /> Interactive Browser Simulator
                     </h4>
                     <span className="text-[10px] text-[#657184] font-mono">Simulating client & server interaction</span>
@@ -203,7 +203,7 @@ export const Projects: React.FC = () => {
                     <div className="space-y-2">
                       {activeModal.features.map((f, idx) => (
                         <div key={idx} className="flex items-start gap-2 text-xs text-[#4d5968]">
-                          <CheckCircle size={14} className="text-emerald-400 shrink-0 mt-0.5" />
+                          <CheckCircle size={14} className="text-[#52765d] shrink-0 mt-0.5" />
                           <span>{f}</span>
                         </div>
                       ))}
