@@ -171,7 +171,7 @@ export const Hero: React.FC<HeroProps> = ({ onExplore }) => {
 
                 {/* Upload Hover Overlay */}
                 {/* <div className="absolute inset-0 bg-black/70 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center p-6 text-center z-20">
-                  <div className="p-4 rounded-full bg-[#294d73] text-[#202a38] mb-3 shadow-lg transform group-hover:scale-110 transition-transform">
+                  <div className="p-4 rounded-full bg-[#294d73] text-white mb-3 shadow-lg transform group-hover:scale-110 transition-transform">
                     <Camera size={28} />
                   </div>
                   <p className="text-sm font-bold text-[#202a38] mb-1">Custom Image Placeholder</p>
@@ -179,7 +179,7 @@ export const Hero: React.FC<HeroProps> = ({ onExplore }) => {
                     Click below to upload your own photo to personalize this portfolio instantly!
                   </p>
                   
-                  <label className="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#294d73] to-[#294d73] hover:from-[#42698f] hover:to-[#42698f] text-[#202a38] font-medium text-xs flex items-center gap-2 cursor-pointer shadow-lg transition-all">
+                  <label className="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#294d73] to-[#294d73] hover:from-[#42698f] hover:to-[#42698f] text-white font-medium text-xs flex items-center gap-2 cursor-pointer shadow-lg transition-all">
                     <Upload size={14} />
                     <span>Choose Photo</span>
                     <input
