@@ -77,7 +77,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection, setActiveSection 
               onClick={() => handleNavClick(item.id)}
               className={`px-5 py-2 rounded-full text-sm font-medium transition-all duration-200 cursor-pointer ${
                 activeSection === item.id
-                  ? 'bg-gradient-to-r from-[#294d73] to-[#294d73] text-[#202a38] shadow-md shadow-[#315d86]/15 font-semibold'
+                  ? 'bg-[#294d73] text-white shadow-md shadow-[#315d86]/15 font-semibold'
                   : 'text-[#657184] hover:text-[#202a38] hover:bg-[#e7e9ed]/50'
               }`}
             >
@@ -119,7 +119,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection, setActiveSection 
                 onClick={() => handleNavClick(item.id)}
                 className={`flex items-center justify-between px-4 py-3 rounded-xl text-base font-medium transition-colors cursor-pointer ${
                   activeSection === item.id
-                    ? 'bg-gradient-to-r from-[#294d73]/20 to-[#294d73]/20 border border-[#315d86] text-[#202a38] font-semibold'
+                    ? 'bg-gradient-to-r from-[#294d73]/20 to-[#294d73]/20 border border-[#315d86] text-[#294d73] font-semibold'
                     : 'text-[#4d5968] hover:bg-[#eeedf0]'
                 }`}
               >
@@ -130,7 +130,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection, setActiveSection 
             <div className="pt-4 mt-2 border-t border-[#d9dee5] flex flex-col gap-3">
               <a
                 href="mailto:arjunpsd2020@gmail.com"
-                className="w-full py-3 bg-[#294d73] rounded-xl text-[#202a38] text-center font-medium shadow-lg shadow-[#294d73]/10 flex items-center justify-center gap-2 cursor-pointer"
+                className="w-full py-3 bg-[#294d73] rounded-xl text-white text-center font-medium shadow-lg shadow-[#294d73]/10 flex items-center justify-center gap-2 cursor-pointer"
               >
                 <Terminal size={16} />
                 arjunpsd2020@gmail.com
