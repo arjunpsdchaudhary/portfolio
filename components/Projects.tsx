@@ -52,7 +52,7 @@ export const Projects: React.FC = () => {
                 onClick={() => setActiveCategory(cat.id)}
                 className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-medium transition-all cursor-pointer ${
                   activeCategory === cat.id
-                    ? 'bg-gradient-to-r from-[#294d73] to-[#294d73] text-[#202a38] shadow-lg shadow-[#294d73]/10 font-semibold scale-105'
+                    ? 'bg-[#294d73] text-white shadow-lg shadow-[#294d73]/10 font-semibold scale-105'
                     : 'bg-[#eeedf0] border border-[#d9dee5] text-[#657184] hover:text-[#202a38] hover:border-[#cbd3dd]'
                 }`}
               >
@@ -121,7 +121,7 @@ export const Projects: React.FC = () => {
               <div className="p-6 pt-0 mt-auto">
                 <button
                  // onClick={() => setActiveModal(project)}
-                  className="w-full py-3.5 px-4 rounded-xl bg-[#294d73] hover:from-[#42698f] hover:to-[#42698f] text-[#202a38] font-semibold text-sm shadow-lg shadow-[#315d86]/15 flex items-center justify-center gap-2 transition-all transform group-hover:scale-[1.02] cursor-pointer"
+                  className="w-full py-3.5 px-4 rounded-xl bg-[#294d73] hover:bg-[#42698f] text-white font-semibold text-sm shadow-lg shadow-[#315d86]/15 flex items-center justify-center gap-2 transition-all transform group-hover:scale-[1.02] cursor-pointer"
                 >
                    <a href="https://github.com/arjunpsdchaudhary" className='w-full flex items-center justify-center gap-2 transition-all transform group-hover:scale-[1.02] cursor-pointer'>
                    <img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/github.png" alt="github"/>
