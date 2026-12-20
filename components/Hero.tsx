@@ -161,7 +161,7 @@ export const Hero: React.FC<HeroProps> = ({ onExplore }) => {
 
                 {/* Overlay Badge */}
                 <div className="absolute top-4 left-4 z-10 bg-[#202a38]/85 backdrop-blur-md px-3 py-1.5 rounded-full border border-white/20 text-xs text-white font-mono flex items-center gap-2">
-                  <span className="w-2 h-2 rounded-full bg-blue-400 animate-ping" />
+                  <span className="w-2 h-2 rounded-full bg-[#42698f] animate-ping" />
                   <span>Arjun Prasad Chaudhary</span>
                 </div>
 
@@ -195,7 +195,7 @@ export const Hero: React.FC<HeroProps> = ({ onExplore }) => {
               {/* Upload Controls Bar Below Image */}
               {/* <div className="mt-3 p-3 bg-[#eeedf0] rounded-2xl border border-[#d9dee5] flex items-center justify-between">
                 <div className="flex items-center gap-2 text-xs text-[#4d5968]">
-                  <div className={`w-2.5 h-2.5 rounded-full ${imageUploaded ? 'bg-[#52765d]' : 'bg-blue-400'}`} />
+                  <div className={`w-2.5 h-2.5 rounded-full ${imageUploaded ? 'bg-[#52765d]' : 'bg-[#42698f]'}`} />
                   <span className="truncate">{imageUploaded ? "Custom Photo Uploaded" : "Default High-Res Avatar"}</span>
                 </div>
 
